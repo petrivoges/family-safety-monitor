@@ -1,0 +1,44 @@
+{
+  "self_harm": [
+    {
+      "id": "direct-concern",
+      "risk_level": "high",
+      "patterns": ["\\b(suicid(?:e|al)|self[- ]harm|hurt myself)\\b"]
+    }
+  ],
+  "explicit": [
+    {
+      "id": "explicit-language",
+      "risk_level": "medium",
+      "patterns": ["\\b(porn(?:ography)?|nudes?)\\b"]
+    }
+  ],
+  "bullying": [
+    {
+      "id": "threat-or-harassment",
+      "risk_level": "medium",
+      "patterns": ["\\b(threaten(?:ing)?|bully(?:ing)?)\\b"]
+    }
+  ],
+  "grooming": [
+    {
+      "id": "unsafe-contact",
+      "risk_level": "high",
+      "patterns": ["\\b(keep this secret from your parents|send me pictures)\\b"]
+    }
+  ],
+  "violence": [
+    {
+      "id": "violent-threat",
+      "risk_level": "high",
+      "patterns": ["\\b(kill you|shoot you|bomb threat)\\b"]
+    }
+  ],
+  "substances": [
+    {
+      "id": "substance-reference",
+      "risk_level": "low",
+      "patterns": ["\\b(vaping|cannabis|overdose)\\b"]
+    }
+  ]
+}
