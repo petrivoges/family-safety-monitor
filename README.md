@@ -39,3 +39,19 @@ fly deploy
 
 The configured Fly.io health check uses `GET /health`. Do not commit `.env` files
 or real device, admin, or webhook tokens.
+
+## Android agent
+
+Phase 2 is in `android-agent/`. Open that directory in Android Studio or build it
+with Gradle:
+
+```sh
+cd android-agent
+gradle assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
+
+The app requires Android 10 or newer. Use the setup screen to enter an HTTPS
+backend URL, a configured `DEVICE_TOKENS_JSON` device ID and token. Then grant
+Notification Access and enable the app's Accessibility service in Android settings.
+The accessibility service is restricted to Chrome, Google Search, and YouTube.
